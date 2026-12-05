@@ -1,5 +1,6 @@
 #pragma once
 #include <string>
+#include <cstdio>
 #include <vector>
 #include <fstream>
 #include <chrono>
@@ -7,6 +8,17 @@
 
 class JsonReporter {
 public:
+    static std::string esc(const std::string& s) {
+        std::string o;
+        for (unsigned char c : s) {
+            if (c == '"') o += "\\\"";
+            else if (c == '\\') o += "\\\\";
+            else if (c < 0x20) { char b[8]; snprintf(b, sizeof b, "\\u%04x", c); o += b; }
+            else o += static_cast<char>(c);
+        }
+        return o;
+    }
+
     struct FlowInfo {
         std::string src_ip;
         std::string dst_ip;
@@ -49,7 +61,7 @@ public:
 
         f << "  \"app_breakdown\": {\n";
         for (size_t i = 0; i < app_stats.size(); i++) {
-            f << "    \"" << app_stats[i].first << "\": " << app_stats[i].second;
+            f << "    \"" << esc(app_stats[i].first) << "\": " << app_stats[i].second;
             if (i + 1 < app_stats.size()) f << ",";
             f << "\n";
         }
@@ -59,17 +71,17 @@ public:
         for (size_t i = 0; i < flows.size(); i++) {
             const auto& fl = flows[i];
             f << "    {\n";
-            f << "      \"src_ip\": \"" << fl.src_ip << "\",\n";
-            f << "      \"dst_ip\": \"" << fl.dst_ip << "\",\n";
+            f << "      \"src_ip\": \"" << esc(fl.src_ip) << "\",\n";
+            f << "      \"dst_ip\": \"" << esc(fl.dst_ip) << "\",\n";
             f << "      \"src_port\": " << fl.src_port << ",\n";
             f << "      \"dst_port\": " << fl.dst_port << ",\n";
-            f << "      \"app\": \"" << fl.app << "\",\n";
-            f << "      \"sni\": \"" << fl.sni << "\",\n";
+            f << "      \"app\": \"" << esc(fl.app) << "\",\n";
+            f << "      \"sni\": \"" << esc(fl.sni) << "\",\n";
             f << "      \"packets\": " << fl.packets << ",\n";
-            f << "      \"blocked\": " << (fl.blocked ? "true" : "false") << "\n";
+            f << "      \"blocked\": " << (fl.blocked ? "true" : "false") << ",\n";
             f << "      \"matched_patterns\": [";
             for (size_t j = 0; j < fl.matched_patterns.size(); j++) {
-                f << "\"" << fl.matched_patterns[j] << "\"";
+                f << "\"" << esc(fl.matched_patterns[j]) << "\"";
                 if (j + 1 < fl.matched_patterns.size()) f << ", ";
             }
             f << "]\n";

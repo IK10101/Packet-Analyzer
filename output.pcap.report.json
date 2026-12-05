@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-09-25T13:51:31",
+  "timestamp": "2026-12-05T11:17:17",
   "summary": {
     "total_packets": 77,
     "forwarded": 77,
@@ -35,7 +35,7 @@
       "app": "HTTPS",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -46,7 +46,7 @@
       "app": "HTTPS",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -57,7 +57,7 @@
       "app": "HTTPS",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -68,7 +68,7 @@
       "app": "HTTPS",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -79,7 +79,7 @@
       "app": "DNS",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -90,7 +90,7 @@
       "app": "HTTPS",
       "sni": "httpbin.org",
       "packets": 2,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -101,7 +101,7 @@
       "app": "HTTPS",
       "sni": "example.com",
       "packets": 2,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -112,7 +112,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -123,7 +123,7 @@
       "app": "Apple",
       "sni": "www.apple.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -134,7 +134,7 @@
       "app": "DNS",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -145,7 +145,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -156,7 +156,7 @@
       "app": "Twitter/X",
       "sni": "twitter.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -167,7 +167,7 @@
       "app": "Instagram",
       "sni": "www.instagram.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -178,7 +178,7 @@
       "app": "Facebook",
       "sni": "www.facebook.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -189,7 +189,7 @@
       "app": "DNS",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -200,7 +200,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -211,7 +211,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -222,7 +222,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -233,7 +233,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -244,7 +244,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -255,7 +255,7 @@
       "app": "DNS",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -266,7 +266,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -277,7 +277,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -288,7 +288,7 @@
       "app": "YouTube",
       "sni": "www.youtube.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -299,7 +299,7 @@
       "app": "GitHub",
       "sni": "github.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -310,7 +310,7 @@
       "app": "Amazon",
       "sni": "www.amazon.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -321,7 +321,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -332,7 +332,7 @@
       "app": "Twitter/X",
       "sni": "www.netflix.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -343,7 +343,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -354,7 +354,7 @@
       "app": "Google",
       "sni": "www.google.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -365,7 +365,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -376,7 +376,7 @@
       "app": "Discord",
       "sni": "discord.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -387,7 +387,7 @@
       "app": "TikTok",
       "sni": "www.tiktok.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -398,7 +398,7 @@
       "app": "Zoom",
       "sni": "zoom.us",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -409,7 +409,7 @@
       "app": "Telegram",
       "sni": "web.telegram.org",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -420,7 +420,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -431,7 +431,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -442,7 +442,7 @@
       "app": "Cloudflare",
       "sni": "www.cloudflare.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -453,7 +453,7 @@
       "app": "Spotify",
       "sni": "open.spotify.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -464,7 +464,7 @@
       "app": "HTTPS",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -475,7 +475,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -486,7 +486,7 @@
       "app": "Unknown",
       "sni": "",
       "packets": 1,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     },
     {
@@ -497,7 +497,7 @@
       "app": "Twitter/X",
       "sni": "www.microsoft.com",
       "packets": 3,
-      "blocked": false
+      "blocked": false,
       "matched_patterns": []
     }
   ]
