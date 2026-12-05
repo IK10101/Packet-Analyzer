@@ -232,7 +232,8 @@ int main(int argc, char* argv[]) {
                     auto host = HTTPHostExtractor::extract(raw.data.data() + payload_offset, payload_len);
                     if (host) {
                         flow.sni = *host;
-                        flow.app_type = sniToAppType(*host);
+                        AppType t = sniToAppType(*host);
+                        flow.app_type = (t == AppType::HTTPS) ? AppType::HTTP : t;
                     }
                 }
             }

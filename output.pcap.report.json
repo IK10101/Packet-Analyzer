@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T11:17:17",
+  "timestamp": "2026-12-05T11:23:42",
   "summary": {
     "total_packets": 77,
     "forwarded": 77,
@@ -7,11 +7,11 @@
     "active_flows": 43
   },
   "app_breakdown": {
-    "HTTPS": 39,
+    "HTTPS": 37,
     "Unknown": 16,
+    "HTTP": 4,
     "DNS": 4,
     "Twitter/X": 3,
-    "HTTP": 2,
     "TikTok": 1,
     "Telegram": 1,
     "Amazon": 1,
@@ -87,7 +87,7 @@
       "dst_ip": "185.199.108.153",
       "src_port": 64312,
       "dst_port": 80,
-      "app": "HTTPS",
+      "app": "HTTP",
       "sni": "httpbin.org",
       "packets": 2,
       "blocked": false,
@@ -98,7 +98,7 @@
       "dst_ip": "93.184.216.34",
       "src_port": 58936,
       "dst_port": 80,
-      "app": "HTTPS",
+      "app": "HTTP",
       "sni": "example.com",
       "packets": 2,
       "blocked": false,
